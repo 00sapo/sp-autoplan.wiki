@@ -233,7 +233,7 @@ We now can preview the priority list:
 
 Once run "dry schedule", we can notice an alert about a missed deadline:
 
-<img width="986" height="674" alt="immagine" src="https://github.com/user-attachments/assets/ddae3d4a-d2fe-474e-afd5-5ad98dac984c" />
+<img width="300" alt="immagine" src="https://github.com/user-attachments/assets/ddae3d4a-d2fe-474e-afd5-5ad98dac984c" />
 
 And below the priority list we now have the schedule preview:
 
